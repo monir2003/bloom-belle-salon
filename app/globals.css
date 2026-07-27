@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  /* Bloom & Belle Salon — luxury design system */
+  --color-primary: #D4AF37;
+  --color-background: #F8F5F0;
+  --color-dark: #1B1B1B;
+  --color-accent: #F3D8D8;
+}
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-background: var(--color-background);
+  --color-dark: var(--color-dark);
+  --color-accent: var(--color-accent);
+  --font-heading: var(--font-playfair);
+  --font-body: var(--font-poppins);
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-dark);
+  font-family: var(--font-body), sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading), serif;
+}
